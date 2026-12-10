@@ -1,0 +1,237 @@
+/* Chronopane's site. Colours are the app's own: its icon blue and annotation red on a cool
+   window grey. System fonts only (nothing is loaded from elsewhere). */
+
+:root {
+    --paper: #EEF1F5;
+    --sheet: #FFFFFF;
+    --ink: #18202B;
+    --muted: #556070;
+    --line: #D5DBE3;
+    --blue: #2563EB;
+    --blue-deep: #1D4FC4;
+    --red: #E5322D;
+
+    --rounded: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Helvetica Neue", sans-serif;
+    --text: system-ui, -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+    color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--paper); }
+
+body {
+    margin: 0;
+    color: var(--ink);
+    font: 400 1.0625rem/1.55 var(--text);
+    -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--blue); text-underline-offset: 0.18em; }
+a:hover { color: var(--blue-deep); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+
+.wrap {
+    width: min(100% - 3rem, 68rem);
+    margin-inline: auto;
+}
+
+/* Top bar */
+
+.top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: 1.5rem;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--ink);
+    font: 700 1.125rem/1 var(--rounded);
+    text-decoration: none;
+}
+.brand img { width: 2rem; height: 2rem; }
+.top nav a { color: var(--muted); text-decoration: none; }
+.top nav a:hover { color: var(--ink); }
+
+/* Hero: the headline sits in a capture selection, like an area being chosen in the app. */
+
+.hero { padding-block: 3.5rem 4.5rem; }
+
+.selection {
+    position: relative;
+    display: inline-block;
+    margin: 0 0 2rem -1.25rem;
+    padding: 1rem 1.25rem 1.1rem;
+    border: 1.5px dashed rgb(37 99 235 / 0.55);
+    background: rgb(255 255 255 / 0.55);
+}
+
+/* The four corner brackets, as on the app icon. */
+.selection::before,
+.selection::after,
+.selection > .corners::before,
+.selection > .corners::after {
+    content: "";
+    position: absolute;
+    width: 1.4rem;
+    height: 1.4rem;
+    border: 0 solid var(--blue);
+}
+.selection::before { top: -0.4rem; left: -0.4rem; border-top-width: 5px; border-left-width: 5px; }
+.selection::after { top: -0.4rem; right: -0.4rem; border-top-width: 5px; border-right-width: 5px; }
+.selection > .corners::before { bottom: -0.4rem; left: -0.4rem; border-bottom-width: 5px; border-left-width: 5px; }
+.selection > .corners::after { bottom: -0.4rem; right: -0.4rem; border-bottom-width: 5px; border-right-width: 5px; }
+
+/* A numbered step pinned to the selection, as the Step tool draws it. */
+.step {
+    position: absolute;
+    top: -1.1rem;
+    right: 2.2rem;
+    display: grid;
+    place-items: center;
+    width: 2.2rem;
+    height: 2.2rem;
+    border: 2.5px solid #fff;
+    border-radius: 50%;
+    background: var(--red);
+    color: #fff;
+    font: 800 1.05rem/1 var(--rounded);
+    box-shadow: 0 2px 6px rgb(24 32 43 / 0.25);
+}
+
+h1 {
+    margin: 0;
+    font: 800 clamp(2.1rem, 6.4vw, 4.6rem)/1.04 var(--rounded);
+    letter-spacing: -0.025em;
+}
+.hero h1 span { display: block; }
+
+.lede {
+    max-width: 38rem;
+    margin: 0 0 2.25rem;
+    color: var(--muted);
+    font-size: 1.25rem;
+    line-height: 1.5;
+}
+
+.get {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1.25rem;
+}
+
+.download {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.85rem 1.5rem;
+    border-radius: 0.7rem;
+    background: var(--blue);
+    color: #fff;
+    font: 700 1.0625rem/1 var(--rounded);
+    text-decoration: none;
+    box-shadow: 0 1px 0 rgb(255 255 255 / 0.25) inset, 0 6px 16px rgb(37 99 235 / 0.28);
+}
+.download:hover { background: var(--blue-deep); color: #fff; }
+.download svg { width: 1.1rem; height: 1.1rem; }
+
+.release { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+/* What it does */
+
+.features {
+    padding-block: 3.5rem;
+    border-top: 1px solid var(--line);
+}
+
+h2 {
+    margin: 0 0 1.75rem;
+    font: 700 1.6rem/1.2 var(--rounded);
+    letter-spacing: -0.01em;
+}
+
+.list {
+    display: grid;
+    grid-template-columns: 9rem minmax(0, 40rem);
+    gap: 1.1rem 2rem;
+    margin: 0;
+}
+.list dt { font: 700 1.0625rem/1.55 var(--rounded); }
+.list dd { margin: 0; color: var(--muted); }
+
+kbd {
+    padding: 0.05em 0.35em;
+    border: 1px solid var(--line);
+    border-radius: 0.3em;
+    background: var(--sheet);
+    font: inherit;
+    font-size: 0.92em;
+}
+
+/* Privacy note on the home page */
+
+.yours {
+    padding-block: 3.5rem 4rem;
+    border-top: 1px solid var(--line);
+}
+.yours p { max-width: 40rem; margin: 0 0 1rem; }
+
+/* Footer */
+
+footer {
+    padding-block: 2rem 3rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+footer ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+footer a { color: var(--muted); }
+footer a:hover { color: var(--ink); }
+
+/* Long-form pages (privacy) */
+
+.page {
+    max-width: 42rem;
+    padding-block: 2.5rem 4rem;
+}
+.page h1 { max-width: none; margin-bottom: 0.5rem; font-size: clamp(2.2rem, 5vw, 3rem); }
+.page .updated { margin: 0 0 2.5rem; color: var(--muted); }
+.page h2 { margin: 2.5rem 0 0.75rem; font-size: 1.3rem; }
+.page p, .page li { margin: 0 0 0.9rem; }
+.page ul { padding-left: 1.25rem; }
+
+@media (max-width: 40rem) {
+    .hero { padding-block: 2rem 3.5rem; }
+    .selection { margin-left: 0; }
+    .lede { font-size: 1.125rem; }
+    .list { grid-template-columns: 1fr; gap: 0.25rem; }
+    .list dd { margin-bottom: 1rem; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    /* The one moment of motion: the selection is drawn when the page opens. */
+    .selection { animation: select 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+    .step { animation: pin 0.35s 0.55s cubic-bezier(0.3, 1.6, 0.5, 1) both; }
+}
+
+@keyframes select {
+    from { clip-path: inset(0 100% 100% 0); }
+    to { clip-path: inset(-1rem -1rem -1rem -1rem); }
+}
+@keyframes pin {
+    from { transform: scale(0); }
+    to { transform: scale(1); }
+}

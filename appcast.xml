@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chronopane's update feed, read by every installed copy (Sparkle). Each release adds an
+     <item> at the top of the channel; scripts/release.sh in the app's repository writes them. -->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>Chronopane</title>
+        <link>https://chronopane.com/</link>
+        <description>Updates for Chronopane.</description>
+        <language>en</language>
+    </channel>
+</rss>
