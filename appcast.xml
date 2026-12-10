@@ -1,11 +1,30 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Chronopane's update feed, read by every installed copy (Sparkle). Each release adds an
-     <item> at the top of the channel; scripts/release.sh in the app's repository writes them. -->
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><!-- Chronopane's update feed, read by every installed copy (Sparkle). Each release adds an
+     <item> at the top of the channel; scripts/release.sh in the app's repository writes them. --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
     <channel>
         <title>Chronopane</title>
         <link>https://chronopane.com/</link>
         <description>Updates for Chronopane.</description>
         <language>en</language>
+        <item>
+            <title>Version 1.0.0</title>
+            <pubDate>Thu, 10 Dec 2026 19:01:41 GMT</pubDate>
+            <sparkle:version>138</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>The first public release of Chronopane.</p>
+<ul>
+<li>Capture an area, a window or the whole screen, after a countdown if you like, or scroll a long page into one image.</li>
+<li>Record the screen as a video, with sound (macOS 15 or later), trim it and make a GIF.</li>
+<li>Mark up captures with arrows, boxes, text, callouts, numbered steps, a highlighter, a pen, a spotlight, a magnifier and pixelation.</li>
+<li>Copy the text out of any capture, and search your library by the words in it.</li>
+<li>Keep the library in iCloud Drive to have it on every Mac.</li>
+</ul>]]></description>
+            <enclosure url="https://chronopane.com/downloads/Chronopane-1.0.0.dmg" type="application/octet-stream" sparkle:edSignature="2FuhTi1/AiW67s6gZHBD1U2h8cSfWR10cFBoajlxifPK9hbOe6v7cnOHQ7rVW5a2FahGhEPbjAuxB9uYMvWODA==" length="3709348"></enclosure>
+        </item>
     </channel>
-</rss>
+</rss><!-- sparkle-signatures:
+edSignature: jNdBXSyXs7IZEM61tK9eLlmlPJLTgoO1XCb48sOwwfkkldSiYzLcpbJ2ZveKTUImj9lUdSxzQw3xITw0q68IBw==
+length: 2035
+-->
