@@ -8,6 +8,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates for Chronopane.</description>
         <language>en</language>
         <item>
+            <title>Version 1.0.1</title>
+            <pubDate>Thu, 10 Dec 2026 21:00:34 GMT</pubDate>
+            <sparkle:version>139</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>This release checks that automatic updates work. Nothing else has changed.</p>]]></description>
+            <enclosure url="https://chronopane.com/downloads/Chronopane-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="R8nuwln4lcufSHvffiOK2z0HL1enVtVZ5DhefxZQo3PUKGaJ9Z9MrfGx7CxsLnc7tJO1lrpHkZx/bn5TpFjQDA==" length="3709345"/>
+        </item>
+        <item>
             <title>Version 1.0.0</title>
             <pubDate>Thu, 10 Dec 2026 19:01:41 GMT</pubDate>
             <sparkle:version>138</sparkle:version>
@@ -24,7 +33,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <enclosure url="https://chronopane.com/downloads/Chronopane-1.0.0.dmg" type="application/octet-stream" sparkle:edSignature="2FuhTi1/AiW67s6gZHBD1U2h8cSfWR10cFBoajlxifPK9hbOe6v7cnOHQ7rVW5a2FahGhEPbjAuxB9uYMvWODA==" length="3709348"></enclosure>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: jNdBXSyXs7IZEM61tK9eLlmlPJLTgoO1XCb48sOwwfkkldSiYzLcpbJ2ZveKTUImj9lUdSxzQw3xITw0q68IBw==
-length: 2035
+</rss>
+<!-- sparkle-signatures:
+edSignature: 2SHhIX4bQXu0k4pLbc27fYhVYMHta0zGyWR/1DAeenZhEtwYnMe4tl5GGaJpBksX3YgqAzuz705vt/ZGiwUBCw==
+length: 2751
 -->
