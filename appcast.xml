@@ -8,6 +8,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates for Chronopane.</description>
         <language>en</language>
         <item>
+            <title>Version 1.0.2</title>
+            <pubDate>Fri, 11 Dec 2026 11:53:12 GMT</pubDate>
+            <sparkle:version>158</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><strong>Adjust an area before you capture it.</strong> After you drag out an area, it stays on screen with handles: drag a handle to resize it, or drag inside to move it, then press Return to capture it. The same goes for recordings and scrolling captures. Clicking a window or pressing F still captures straight away, and Esc still cancels.</p>
+<p><strong>Sturdier libraries.</strong> Capture files damaged or changed by something else, for example on another Mac sharing the library through iCloud Drive, can no longer freeze or slow down the editor.</p>]]></description>
+            <enclosure url="https://chronopane.com/downloads/Chronopane-1.0.2.dmg" type="application/octet-stream" sparkle:edSignature="nmf3ggEVqkjwG88fF9XFRQMvESERfmWqCH4G3PV1ke8TfzKNK+M53T9JpBPnLrecIwxVr4zEBM155sEadE+PDw==" length="3782851"/>
+        </item>
+        <item>
             <title>Version 1.0.1</title>
             <pubDate>Thu, 10 Dec 2026 21:00:34 GMT</pubDate>
             <sparkle:version>139</sparkle:version>
@@ -35,6 +45,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 2SHhIX4bQXu0k4pLbc27fYhVYMHta0zGyWR/1DAeenZhEtwYnMe4tl5GGaJpBksX3YgqAzuz705vt/ZGiwUBCw==
-length: 2751
+edSignature: Rdud8NLP185Lx+xNF9zHTPP7fM/JoOZwVXOKT9qWgmf/gcHmAuwnKjVegMRqKvqLOrp8RGtJGWMbdVJfauZwDg==
+length: 3944
 -->
